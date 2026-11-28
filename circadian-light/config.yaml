@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
 name: Circadian Light by HomeGlo
-version: "1.4.91"
+version: "1.4.92"
 slug: circadian-light
 description: Circadian Light honors your circadian rhythm by intuitively adapting smart lights' color and brightness to your daily pattern
 url: "https://github.com/rweisbein/circadian-light-by-HomeGlo"
@@ -36,6 +36,5 @@ backup_exclude:
   - "*/activity/activity.db-wal"
   - "*/activity/activity.db-shm"
   - "*/activity/.activity.*.tmp*"
-
-# Lab image index sha256:2a1bcc9807593fefd9ae9830fc4f3f2b4433efab83c812c816aca0fee2d9fd44
+# Lab image index sha256:fad0dd931a5b8d8a1561bb85aa7c22d2648601ec01fad8a9e37696c495becca0
 image: ghcr.io/homeglo/circadian-light
