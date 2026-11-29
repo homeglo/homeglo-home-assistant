@@ -1,3 +1,8 @@
+## 1.4.93
+
+### Highlights
+- [small] Pressing Reset, on a switch or in the app, now also cancels a Room's turn-off countdown, so the lights stay on. A switch with its own countdown starts that one instead.
+
 ## 1.4.92
 
 ### Highlights
