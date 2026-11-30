@@ -1,3 +1,7 @@
+## 1.4.94
+
+- Light Lab qualification for the Mom cue, startup-number and ZHA group changes.
+
 ## 1.4.93
 
 - Packaging maintenance for the prebuilt Brain image.
