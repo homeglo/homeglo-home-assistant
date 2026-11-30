@@ -1,3 +1,8 @@
+## 1.4.96
+
+### Highlights
+- [small] Fixed a connection error when opening Circadian Light from the Home Assistant sidebar.
+
 ## 1.4.95
 
 ### Highlights
