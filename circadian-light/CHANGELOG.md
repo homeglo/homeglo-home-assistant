@@ -1,3 +1,8 @@
+## 1.4.95
+
+### Highlights
+- [headline] The Circadian Light sidebar in Home Assistant now opens the app.
+
 ## 1.4.94
 
 - Light Lab qualification for the Mom cue, startup-number and ZHA group changes.
