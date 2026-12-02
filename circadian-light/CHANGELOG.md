@@ -1,3 +1,7 @@
+## 1.4.98
+
+- The Home Assistant panel carries HomeGlo App 1.1.0 (build 65).
+
 ## 1.4.97
 
 - Light Lab validation build for owner-enabled remote access.
