@@ -1,3 +1,19 @@
+## 1.4.98
+
+### Highlights
+- [headline] Use the App away from home.
+- [headline] Remove a lost phone.
+- [headline] Lights come back as they were after a power cut.
+- [small] Choose Sections that don't turn on with their Room.
+- [small] A Room's motion timer or door now turns off the whole Room, Sections included.
+- [small] Motion fixes, and Zone Reset fixes.
+- [small] Identify now lights a bulb that's off.
+- [small] Lights that come back after losing power are corrected right away.
+- [small] Finish setup can start a smart plug.
+- [small] The support report now includes the health of your switches and sensors.
+- [small] Manage Lights shows started relays and hides group devices.
+- [small] The Home Assistant panel matches the latest App.
+
 ## 1.4.96
 
 ### Highlights
