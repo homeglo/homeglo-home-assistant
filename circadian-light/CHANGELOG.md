@@ -1,3 +1,14 @@
+## 1.4.99
+
+- The Home Assistant panel carries HomeGlo App 1.1.0 (build 65).
+
+- Emergency shows when the Brain is turning lights on or returning them to their prior settings. End fades over four seconds.
+- Zone Sun dimming now uses full strength. The On/Off switch and each Room's exposure stay available.
+
+### Release and support
+- Overlay metadata for this release uses `settings_at_start: changes`. A legacy Zone with Sun dimming On and stored strength zero carries over as Off and clears the zero on the next settings save.
+- In a Zigbee Room started with one group command, a bulb assumed On by Home Assistant counts as reached for Emergency progress.
+
 ## 1.4.98
 
 - The Home Assistant panel carries HomeGlo App 1.1.0 (build 65).
