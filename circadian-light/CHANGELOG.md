@@ -1,3 +1,7 @@
+## 1.4.102
+
+- Light Lab validation for HG-79 invite links and Direct Hue.
+
 ## 1.4.101
 
 - Light Lab validation for Direct Hue, derived glo reads and Brain update status.
