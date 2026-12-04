@@ -1,3 +1,14 @@
+## 2.0.0
+
+### Highlights
+- [headline] Use your lights from anywhere
+- [small] Lights on gently from a hold
+- [small] Choose what a tap does when lights are off
+- [small] Emergency shows its progress and fades back in 4 seconds
+- [small] Sun dimming now always runs at full strength
+- [small] Support reports no longer slow your switches
+- [small] Fixed a brief flash of color after a reconnect
+
 ## 1.4.96
 
 ### Highlights
