@@ -1,3 +1,7 @@
+## 1.4.101
+
+- Light Lab validation for Direct Hue, derived glo reads and Brain update status.
+
 ## 1.4.99
 
 - The Home Assistant panel carries HomeGlo App 1.1.0 (build 65).
