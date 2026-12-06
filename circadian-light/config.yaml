@@ -6,6 +6,7 @@ description: Circadian Light honors your circadian rhythm by intuitively adaptin
 url: "https://github.com/rweisbein/circadian-light-by-HomeGlo"
 arch:
   - aarch64
+  - amd64
 init: false
 auth_api: true
 homeassistant_api: true
