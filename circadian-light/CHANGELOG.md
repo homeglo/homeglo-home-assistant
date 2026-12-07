@@ -1,3 +1,22 @@
+## 2.0.1
+
+### Highlights
+
+- [headline] Lights you move to another Room in Home Assistant can come back under To set up so you can check them. Working lights confirm by themselves after two days.
+- [small] Pins you set now also hold sun dimming and daylight color steady.
+- [small] New glo Pins end when your curve reaches their chosen moment.
+- [small] Room names you set in the App now stay on Home even when the Home Assistant Area has a different name.
+- [small] A light already in Devices no longer also shows as available to add.
+- [small] Room adjustments under a Zone Pin now fade back to the Zone's Pin without leaving an extra Room Pin.
+- [small] Rooms following a Zone Pin now return smoothly when it ends.
+- [small] New Homes no longer add the built-in Evening Layer through Manage lights; existing Layers stay.
+- [small] Brightness readouts now follow warm-color fade limits and Section timer warnings.
+- [small] The Home Assistant add-on and sidebar are now named Circadian Light Brain.
+
+### Release details
+
+- The Home Assistant panel carries HomeGlo App 1.1.0 (build 65).
+
 ## 2.0.0
 
 ### Highlights
