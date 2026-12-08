@@ -1,3 +1,16 @@
+## 2.0.5
+
+### Highlights
+
+- [small] Rooms held Off during Party now stay Off after the Brain restarts.
+- [small] Improved control of plugs used for lamps.
+- [small] Improved responsiveness while preparing Support reports.
+
+### Release details
+
+- The Home Assistant panel carries HomeGlo App 1.1.0 (build 85).
+- Paid-plan receipts remain off; paid feature gates remain open.
+
 ## 2.0.1
 
 ### Highlights

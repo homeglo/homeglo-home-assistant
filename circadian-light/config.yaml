@@ -1,8 +1,8 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
-name: Circadian Light by HomeGlo
-version: "2.0.1"
+name: Circadian Light Brain
+version: "2.0.5"
 slug: circadian-light
-description: Circadian Light honors your circadian rhythm by intuitively adapting smart lights' color and brightness to your daily pattern
+description: Circadian Light Brain honors your circadian rhythm by intuitively adapting smart lights' color and brightness to your daily pattern
 url: "https://github.com/rweisbein/circadian-light-by-HomeGlo"
 arch:
   - aarch64
@@ -21,7 +21,7 @@ ingress: true
 ingress_port: 8099
 ingress_entry: /
 panel_icon: mdi:lightbulb
-panel_title: Circadian Light
+panel_title: Circadian Light Brain
 panel_admin: false
 options:
   product_api_origin: ""
