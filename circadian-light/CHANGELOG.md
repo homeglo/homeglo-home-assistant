@@ -1,3 +1,20 @@
+## 2.0.8
+
+### Release details
+
+- The Home Assistant panel carries HomeGlo App 1.1.0 (build 85).
+- Adds Brain support for guided moves between the authorized Internal and Early add-on addresses.
+- Keeps absent-owner take-back fail-closed and retries transient recovery checks.
+- Paid-plan receipts remain off.
+
+## 2.0.7
+
+### Release details
+
+- The Home Assistant panel carries HomeGlo App 1.1.0 (build 85).
+- This test-ring Lab candidate includes the signed glo ladder and accepted responsiveness Slice 1.
+- Paid-plan receipts remain off.
+
 ## 2.0.5
 
 ### Highlights
