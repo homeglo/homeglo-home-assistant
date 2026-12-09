@@ -1,11 +1,8 @@
 ## 2.0.8
 
-### Release details
+### Highlights
 
-- The Home Assistant panel carries HomeGlo App 1.1.0 (build 85).
-- Adds Brain support for guided moves between the authorized Internal and Early add-on addresses.
-- Keeps absent-owner take-back fail-closed and retries transient recovery checks.
-- Paid-plan receipts remain off.
+- Move between update rings from the App.
 
 ## 2.0.7
 
