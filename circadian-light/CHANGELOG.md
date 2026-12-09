@@ -1,21 +1,15 @@
 ## 2.0.9
 
-### Release details
+### Highlights
 
-- Adds passive Dispatch strategy gauges for the authorized Internal R0 observation.
-- Keeps authenticated live updates available during Home Assistant reconnects.
-- Names the Internal add-on and sidebar HomeGlo Brain (Daredevil).
-- The Home Assistant panel carries HomeGlo App 1.1.0 (build 85).
-- Paid-plan receipts remain off; dispatch policy is unchanged.
+- The App stays up to date while Home Assistant restarts.
+- Now named HomeGlo Brain in Home Assistant.
 
 ## 2.0.8
 
-### Release details
+### Highlights
 
-- The Home Assistant panel carries HomeGlo App 1.1.0 (build 85).
-- Adds Brain support for guided moves between the authorized Internal and Early add-on addresses.
-- Keeps absent-owner take-back fail-closed and retries transient recovery checks.
-- Paid-plan receipts remain off.
+- Move between update rings from the App.
 
 ## 2.0.7
 
