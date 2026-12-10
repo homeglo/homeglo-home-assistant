@@ -1,3 +1,11 @@
+## 2.0.10
+
+### Highlights
+
+- When you tap a glo or Time Travel ahead, the room stays at that moment until the day catches up.
+- With App 1.1.1 or later, your Home and Room pages switch to the new Time Travel design.
+- Settings › Connections › Brain now checks for a new Brain update as soon as you open it.
+
 ## 2.0.9
 
 ### Highlights
