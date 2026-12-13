@@ -1,3 +1,11 @@
+## 2.0.11
+### Highlights
+- New glo choices, ready for the new App screens.
+### Release details
+- Picking a glo clears that room's pin.
+- Lights stay on while motion still sees you.
+- Hue switches respond faster.
+
 ## 2.0.10
 
 ### Highlights
