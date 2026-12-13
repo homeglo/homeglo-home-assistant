@@ -1,3 +1,10 @@
+## 2.0.8
+### Highlights
+- Use the Circadian app from anywhere, not just at home.
+- Share your home with an invite link.
+### Release details
+- Works with the new Circadian app screens.
+
 ## 2.0.0
 
 ### Highlights
