@@ -1,3 +1,14 @@
+## 2.0.12
+
+### Highlights
+- When Hue lights get two quick changes, Circadian can repeat the last one to help it stick.
+- You can move switches between Rooms. To put one in a Section, set What's plugged in to A light first.
+
+### Release details
+- Run a Moment from a switch and each Room it leaves lit uses its own shutoff timer, unless the Moment sets one.
+- During Emergency, tapping Reset on any Zone in the app ends Emergency throughout your home. Tap again to reset the Zone.
+- Support reports now show how often Circadian sends or skips a Hue retry.
+
 ## 2.0.11
 ### Highlights
 - New glo choices, ready for the new App screens.
