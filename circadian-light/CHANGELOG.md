@@ -1,3 +1,7 @@
+## 2.1.0
+- [headline] Party: pick Rooms and your lights split into colour groups for a show.
+- [small] Same lights, switches and schedules, now on HomeGlo's new Brain engine.
+
 ## 2.0.12
 
 ### Highlights
