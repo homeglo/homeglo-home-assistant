@@ -1,3 +1,11 @@
+## 2.1.4
+- [small] The App updates by itself when something changes, so you don't need to refresh.
+- [small] Room cards show a Glo or Time Travel change within about a second.
+- [small] Home Assistant homes get back Room NiteLite and BriteLite, and the Wake and Bed marks on the Time slider.
+- [small] Owners can turn Party on or off in Light Lab while at home. The Brain restarts briefly to apply it.
+- [small] Rooms added during a Party go back to normal when it ends.
+- [small] Updates restart the Brain faster.
+
 ## 2.1.3
 - [small] Party shows start on Home Assistant homes.
 - [small] History works on Home Assistant homes.
