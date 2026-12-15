@@ -1,3 +1,6 @@
+## 2.1.2
+- [small] Phones connect again on Home Assistant homes.
+
 ## 2.1.1
 - [small] Settings and switch changes save again on Home Assistant homes.
 
