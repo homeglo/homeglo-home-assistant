@@ -1,3 +1,7 @@
+## 2.1.3
+- [small] Party shows start on Home Assistant homes.
+- [small] History works on Home Assistant homes.
+
 ## 2.1.2
 - [small] Phones connect again on Home Assistant homes.
 
