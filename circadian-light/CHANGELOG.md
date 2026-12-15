@@ -1,3 +1,6 @@
+## 2.1.1
+- [small] Settings and switch changes save again on Home Assistant homes.
+
 ## 2.1.0
 - [headline] Party: pick Rooms and your lights split into colour groups for a show.
 - [small] Same lights, switches and schedules, now on HomeGlo's new Brain engine.
