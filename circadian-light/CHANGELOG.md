@@ -1,3 +1,8 @@
+## 2.1.5
+- [small] Party's Sparkle now moves smoothly from light to light, instead of leaving some lights stuck.
+- [small] You can move lights between Rooms again (needs the latest App).
+- [small] Turning a Room off or on now includes its Sections, and Sections show in the App again.
+
 ## 2.1.4
 - [small] The App updates by itself when something changes, so you don't need to refresh.
 - [small] Room cards show a Glo or Time Travel change within about a second.
