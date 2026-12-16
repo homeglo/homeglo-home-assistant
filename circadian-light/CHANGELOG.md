@@ -1,3 +1,8 @@
+## 2.1.6
+- [small] You can create, edit and run Moments in the App again, including starting a Party.
+- [small] Open a Room and tap Lights to see its lights again.
+- [small] Pin, timed Off duty and color controls are back in the App.
+
 ## 2.1.5
 - [small] Party's Sparkle now moves smoothly from light to light, instead of leaving some lights stuck.
 - [small] You can move lights between Rooms again (needs the latest App).
