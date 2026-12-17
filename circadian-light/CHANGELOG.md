@@ -1,3 +1,16 @@
+## 2.1.10
+- [small] Room presses are faster: the Brain uses your light groups again.
+- [small] Room brightness no longer goes blank after the Brain finds a light.
+- [small] Party: white-only lights join in warm or cool white.
+- [small] Find lights that aren't in a Room yet: Identify flashes them.
+- [small] Renaming a light can also rename it in Home Assistant (optional).
+- [small] Motion sensors: set sensitivity, test a sensor, and undo the test.
+- [small] Smart plugs: switch them from the App and choose how each starts.
+- [small] Add a Third Reality contact sensor to a Room.
+- [small] Change your Rooms from the App: merge, make Sections, or remove.
+- [small] After a power cut, lights come back the way they were.
+- [small] BriteLite works from your switches.
+
 ## 2.1.9
 - [small] Party: start, end and countdown answer faster, and lights always return to normal when it ends.
 - [small] Party: choose palettes, the beat and which Rooms join; accent lights join in their own dim colours.
