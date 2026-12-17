@@ -1,3 +1,8 @@
+## 2.1.7
+- [small] Room schedules turn lights on and off again, including at sunrise and sunset.
+- [small] Motion works again with sensors that report both motion and occupancy.
+- [small] The App shows when Emergency is on while the Brain reconnects to Home Assistant.
+
 ## 2.1.6
 - [small] You can create, edit and run Moments in the App again, including starting a Party.
 - [small] Open a Room and tap Lights to see its lights again.
