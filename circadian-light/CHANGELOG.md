@@ -1,3 +1,14 @@
+## 2.1.9
+- [small] Party: start, end and countdown answer faster, and lights always return to normal when it ends.
+- [small] Party: choose palettes, the beat and which Rooms join; accent lights join in their own dim colours.
+- [small] Find a light: tap Identify and it flashes so you can spot it.
+- [small] Rename lights from the App.
+- [small] Edit your Layers from the App.
+- [small] Set the sky (cloudy, pouring, clear) for today when the weather reading is off.
+- [small] Help can send a privacy-safe Brain report to HomeGlo support.
+- [small] Sync refreshes your light groups and tells you if a Room has a problem.
+- [small] Settings shows how many invites are waiting.
+
 ## 2.1.7
 - [small] Room schedules turn lights on and off again, including at sunrise and sunset.
 - [small] Motion works again with sensors that report both motion and occupancy.
