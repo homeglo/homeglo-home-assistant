@@ -1,3 +1,23 @@
+## 2.1.12
+- [small] Switches flash again when a press can't be done, and for Reach and Pin.
+- [small] A light that stops responding is noticed sooner and left alone until it's back.
+- [small] After a power cut, lights come back at the right brightness.
+- [small] A Room whose light group is partly broken still gets its updates.
+- [small] Motion works again right after the Brain restarts.
+- [small] After the Brain restarts, a light turned on outside the Brain in an Off Room goes back off.
+- [small] Off right after a Party ends is instant again.
+- [small] Rooms that were Off before a Party go back Off when it ends.
+- [small] Aurora behaves as it did before.
+- [small] Off is instant even when Home Assistant is slow to answer.
+- [small] Turning lights on from a switch or the App uses the usual fade-up from dim.
+- [small] Brightness and Time Travel changes in the App glide over half a second again.
+- [small] Changing a Room's settings in the App shows on its lights at once.
+- [small] Switch and sensor names and areas sync to Home Assistant again.
+- [small] A lamp that missed a step is put right within a second.
+- [small] Off-duty Rooms are left alone at start-up.
+- [small] Off is instant even while an earlier command is still being answered.
+- [small] Rooms picked for a Party turn on when it starts, even if they were Off.
+
 ## 2.1.11
 - [small] Add, rename, reorder and remove Rooms and Zones from the App.
 - [small] Brightness, Time Travel and Pin changes keep a Room's switch or motion timer going.
