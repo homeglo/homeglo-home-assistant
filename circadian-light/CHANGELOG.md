@@ -1,3 +1,10 @@
+## 2.1.14
+- [small] On Home Assistant homes, the weather once again helps set daytime brightness.
+- [small] Lights no longer jump brighter when a sensor Boost or timer ends during a fade.
+- [small] Hue lights respond more reliably to a press just after Emergency ends or a Party changes the lights.
+- [small] When you choose a light for switch feedback, you can see which groups are unavailable.
+- [small] With automatic confirmation on, working lights in a Room stop showing as new after the time you set.
+
 ## 2.1.13
 - [small] After the Brain restarts, every Room comes back the way the Brain had it.
 - [small] A Party that starts while Rooms are changing picks up the right Rooms.
