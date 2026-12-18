@@ -1,3 +1,17 @@
+## 2.1.11
+- [small] Add, rename, reorder and remove Rooms and Zones from the App.
+- [small] Brightness, Time Travel and Pin changes keep a Room's switch or motion timer going.
+- [small] Back on duty picks up lights you turned on another way.
+- [small] Lights changed outside Circadian are put back within seconds.
+- [small] A light that comes back after losing power catches up straight away.
+- [small] A light you turn off no longer comes back on by itself a few seconds later.
+- [small] Hue Sync: lights in a movie or game session go off duty, then come back when it ends.
+- [small] Party: turning on a Room during a Party brings it into the Party.
+- [small] Party: brightness and Glo changes in a Party Room show straight away.
+- [small] Party can end by returning lights to your Circadian curve.
+- [small] Light groups repair themselves when Rooms change.
+- [small] Fewer repeat commands to your lights.
+
 ## 2.1.10
 - [small] Room presses are faster: the Brain uses your light groups again.
 - [small] Room brightness no longer goes blank after the Brain finds a light.
