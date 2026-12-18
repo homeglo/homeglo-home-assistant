@@ -1,3 +1,12 @@
+## 2.1.13
+- [small] After the Brain restarts, every Room comes back the way the Brain had it.
+- [small] A Party that starts while Rooms are changing picks up the right Rooms.
+- [small] If saved Room settings are lost, the Brain restores them from its last copy and tells you.
+- [small] After a power cut, lights always come back as they were.
+- [small] Move a smart plug to another Room in the App.
+- [small] A switch or App press right after an automatic change goes out faster.
+- [small] A sensor can now Boost just one Section of a Room, like a closet or cabinet.
+
 ## 2.1.12
 - [small] Switches flash again when a press can't be done, and for Reach and Pin.
 - [small] A light that stops responding is noticed sooner and left alone until it's back.
