@@ -1,3 +1,17 @@
+## 2.1.16
+- [small] You can start Emergency from a switch, even when the lights are busy.
+- [small] During Emergency, the Brain keeps trying lights that missed the first signal.
+- [small] When Emergency ends, lights that missed the change get another chance to return to their previous settings.
+- [small] Reset a Zone from a switch to end a Decoration.
+- [small] Lights blink again to confirm a switch press, then return to the brightness and color you saw before.
+- [small] When lights in a Room switch on one at a time, they can reach the set brightness about half a second sooner.
+- [small] Turning a Room off during a Decoration now turns it off and keeps it dark. Turning it on brings it back in the Decoration's light.
+- [small] When you turn a Room on during a Decoration, its lights come on faster.
+- [small] A Room you turn on during the Countdown joins the other Rooms in the same light. If you turn it on just as the Flash is due, it joins half a second after the Flash.
+- [small] If you change a Room after Emergency ends, the Brain remembers your change even after a restart.
+- [small] Moving a light to another Room now works for every light. Lights that share one device move together.
+- [small] Moving a plug to another Room now works for every plug. Outlets that share one device move together.
+
 ## 2.1.15
 - [small] Lights you’ve already saved stop showing up as New. Newly placed lights stay marked New until you confirm them or the reminder expires.
 - [small] Long fades send fewer updates, especially when several Rooms are fading at once.
