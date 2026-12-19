@@ -1,3 +1,14 @@
+## 2.1.15
+- [small] Lights you’ve already saved stop showing up as New. Newly placed lights stay marked New until you confirm them or the reminder expires.
+- [small] Long fades send fewer updates, especially when several Rooms are fading at once.
+- [small] When a light group is busy, the Brain gives it time to catch up before trying again.
+- [small] A press can get through sooner while the Brain is still waiting for a previous lighting update.
+- [small] Support reports show when the Brain sent recent light and switch commands and how long the replies took.
+- [small] Set how often each Room sparkles and how much brighter each sparkle gets.
+- [small] Champagne sparkles have a soft gold tint. Choose Brightness only to keep each light’s color.
+- [small] Choose a 3-second countdown or skip straight from Gather to Flash.
+- [small] Homes set up for a faster countdown can pulse once a second.
+
 ## 2.1.14
 - [small] On Home Assistant homes, the weather once again helps set daytime brightness.
 - [small] Lights no longer jump brighter when a sensor Boost or timer ends during a fade.
