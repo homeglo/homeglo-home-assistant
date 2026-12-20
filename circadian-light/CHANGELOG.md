@@ -1,3 +1,12 @@
+## 2.1.17
+- [small] The Decoration Countdown keeps beating to the end, even when a light stops answering for a moment.
+- [small] At the end of the Countdown, all Decoration lights flash together as one.
+- [small] The Flash and Confetti are at full brightness.
+- [small] Sparkle rests during Confetti, so the colours stay full.
+- [small] During a Decoration, other lights on the same network wait to adjust until Confetti ends. Switches, motion and the App still work at once.
+- [small] Lights that come back during the Flash join the others.
+- [small] Hue lights connected through Home Assistant get the same quick second try as other lights when a Room command is missed.
+
 ## 2.1.16
 - [small] You can start Emergency from a switch, even when the lights are busy.
 - [small] During Emergency, the Brain keeps trying lights that missed the first signal.
