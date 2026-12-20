@@ -1,3 +1,8 @@
+## 2.1.20
+- [small] History shows which Sections stayed off when a Room turned on, in the event details.
+- [small] The sun sheet shows today's sky again, and the day graph shows where sun dimming lowers your light.
+- [small] Owners can add people and phones from Settings › Users again on Home Assistant homes.
+
 ## 2.1.19
 - [small] Afterglow starts changing colour the moment Confetti ends, and Sparkle returns after 30 seconds instead of a minute.
 - [small] Twinkles in Afterglow start from each light's current brightness.
