@@ -1,3 +1,8 @@
+## 2.1.19
+- [small] Afterglow starts changing colour the moment Confetti ends, and Sparkle returns after 30 seconds instead of a minute.
+- [small] Twinkles in Afterglow start from each light's current brightness.
+- [small] Sparkle twinkles look about the same size in dim and bright Rooms.
+
 ## 2.1.18
 - [small] Base keepers dim with the Room for the Countdown, join the Flash at full brightness, then return to their normal light for Confetti and Afterglow.
 - [small] Sparkle changes you save during a Decoration take effect right away.
