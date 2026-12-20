@@ -1,3 +1,12 @@
+## 2.1.18
+- [small] Base keepers dim with the Room for the Countdown, join the Flash at full brightness, then return to their normal light for Confetti and Afterglow.
+- [small] Sparkle changes you save during a Decoration take effect right away.
+- [small] You can change base keepers while Sparkle is running.
+- [small] The Countdown keeps its one-second beat even when a light is slow to answer.
+- [small] A Decoration keeps its Countdown and Flash when a few lights are not yet in its group, and the Brain adds them as soon as they answer.
+- [small] Violet twinkles in Midnight Gold change colour more smoothly, without the extra brightness.
+- [small] The Decoration's Gather keeps your lights' colour and only dims them.
+
 ## 2.1.17
 - [small] The Decoration Countdown keeps beating to the end, even when a light stops answering for a moment.
 - [small] At the end of the Countdown, all Decoration lights flash together as one.
