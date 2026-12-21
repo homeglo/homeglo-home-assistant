@@ -1,3 +1,8 @@
+## 2.1.22
+- [small] Lights that turn on in two steps no longer wait on a light that is slow to answer, so a whole Room finishes in about a second.
+- [small] Decorations: brightening or dimming a Room with its switch now works during a Decoration. Sparkle follows right away; changes made during the show wait for Afterglow or the end. Reset returns the Room to the Decoration's light.
+- [small] Owners can rename a phone and see when each phone was last used, and anyone can forget their own phone.
+
 ## 2.1.21
 - [small] Owners can add people and phones from Settings › Users again, at home on Wi-Fi or while they're away. Check their four digits before you let them in.
 - [small] History shows which Sections stayed off when a Room turned on, in the event details.
