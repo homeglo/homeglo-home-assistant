@@ -1,3 +1,10 @@
+## 2.1.21
+- [small] Owners can add people and phones from Settings › Users again, at home on Wi-Fi or while they're away. Check their four digits before you let them in.
+- [small] History shows which Sections stayed off when a Room turned on, in the event details.
+- [small] The sun sheet shows today's sky again, and the day graph shows where sun dimming lowers your light.
+- [small] Connections shows whether your Home Assistant is connected.
+- [small] Decorations: Sparkle can twinkle in colors with slow fades, and Afterglow is brighter, with colors balanced and warm whites mixed in.
+
 ## 2.1.20
 - [small] History shows which Sections stayed off when a Room turned on, in the event details.
 - [small] The sun sheet shows today's sky again, and the day graph shows where sun dimming lowers your light.
