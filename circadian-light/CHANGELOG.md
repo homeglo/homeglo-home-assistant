@@ -1,3 +1,11 @@
+## 2.1.23
+- [headline] Decorations: new Dabble effect. Between peaks, one light here and there slowly turns a deep color and back, as bright as the lights around it.
+- [small] Decorations: set a countdown time and the lights gather on their own a few minutes before, with two slow blinks to call everyone in. The countdown lands right on the time.
+- [small] Decorations: skip ahead to Afterglow during Confetti, or skip Afterglow to go back to Sparkle.
+- [small] A switch press that crosses a background light update no longer leaves a light off for up to 10 seconds.
+- [small] A Section set with its own switch now gets the same color temperature adjustment as the rest of the Room, so it no longer looks dimmer at warm colors. Reset also restores a Section's own timer to the Room's.
+- [small] Brightness sliders know where your lights are already at their brightest at warm colors.
+
 ## 2.1.22
 - [small] Lights that turn on in two steps no longer wait on a light that is slow to answer, so a whole Room finishes in about a second.
 - [small] Decorations: brightening or dimming a Room with its switch now works during a Decoration. Sparkle follows right away; changes made during the show wait for Afterglow or the end. Reset returns the Room to the Decoration's light.
