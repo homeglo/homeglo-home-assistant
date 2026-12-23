@@ -1,3 +1,20 @@
+## 2.1.24
+- [headline] Decorations: move back and forward through the show, and let the countdown start by itself
+- [small] A Decoration comes back after a restart, and a countdown that was due still lands on time.
+- [small] Dabble works in each room, with your own fade, hold and pace. Afterglow can turn a light white now and then.
+- [small] The countdown keeps its 1-second beat when some lights aren't responding.
+- [headline] A switch for one section can now change the whole room's light
+- [small] Time Travel and Glos on a section's switch move the whole room.
+- [small] Turning on a section always gives light, even when its layer is off at that time. It starts very dim, and Brighter works from there.
+- [small] A section with one layer follows that layer, even when you turn it on with its own switch. Some sections may look dimmer.
+- [small] Turning a room on, or picking a Glo, starts the Room timer from the App and from a Moment too. Motion in any lit section keeps the whole room on.
+- [small] A room no longer dims to half while you're in it.
+- [small] Zone Reset no longer changes a room's timer.
+- [small] Room names match Home Assistant's capital letters.
+- [small] New lights you add in Home Assistant show under Finish setup on Home again.
+- [small] Motion and contact sensors show when they were last used.
+- [small] Diagnostic reports no longer list recent light changes.
+
 ## 2.1.23
 - [headline] Decorations: new Dabble effect. Between peaks, one light here and there slowly turns a deep color and back, as bright as the lights around it.
 - [small] Decorations: set a countdown time and the lights gather on their own a few minutes before, with two slow blinks to call everyone in. The countdown lands right on the time.
