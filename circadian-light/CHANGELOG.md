@@ -1,3 +1,20 @@
+## 2.1.25
+- [headline] Decorations: a better show
+- [small] The lights dip and rise twice, slowly, before the Gather, so everyone knows it's coming.
+- [small] Confetti changes in up to five groups of color and white lights.
+- [small] Confetti winds down over 30 seconds. In Afterglow, lights take turns in color while the rest keep your usual light.
+- [small] Base keepers join the Gather, countdown, flash and Confetti.
+- [small] A room that goes off duty no longer interrupts the countdown.
+- [headline] Dim a room in the evening and it stays dim
+- [small] Your brightness holds until the day's light comes down to meet it, instead of drifting back up. Brightening in the morning works the same way.
+- [small] When your brightness stays, the color still follows the time of day. A restart no longer loses it.
+- [headline] Plugs belong to a section, like lights
+- [small] A plug goes on and off with its section. A fan can have a section of its own and keep running when the room's timer ends.
+- [small] A fan or other plug that isn't a lamp never makes a room count as on.
+- [small] Connections shows devices that need attention: missing, low on battery or not responding.
+- [small] Rooms you haven't set up yet show in the App.
+- [small] The Brain keeps a record of why it changed a light, and more detail when it notices a problem. It stays in your home unless you send it.
+
 ## 2.1.24
 - [headline] Decorations: move back and forward through the show, and let the countdown start by itself
 - [small] A Decoration comes back after a restart, and a countdown that was due still lands on time.
