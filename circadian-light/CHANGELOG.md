@@ -1,3 +1,9 @@
+## 2.1.26
+- [headline] Decorations: a stronger countdown in dim homes
+- [small] Before Gather, the two blinks are quicker.
+- [small] In a dim home, the blinks and countdown beats now go bright enough to see.
+- [small] Dabble and Afterglow share color evenly between bulbs, so a small room no longer gets more than its share.
+
 ## 2.1.25
 - [headline] Decorations: a better show
 - [small] The lights dip and rise twice, slowly, before the Gather, so everyone knows it's coming.
