@@ -1,3 +1,14 @@
+## 2.1.28
+- [headline] Sensors follow the room's timer
+- [small] In a room with a room timer, a sensor uses that time or a shorter one you pick. It can no longer leave the lights on for good.
+- [headline] Your switches, live in the App
+- [small] Try a switch's buttons from your phone.
+- [small] Change where a switch acts and it works right away.
+- [small] A lamp or plug that shares a device with a switch moves to the new room with it.
+- [small] Reset on a section's switch also restarts the room's timer.
+- [small] History shows when the weather changed your light.
+- [small] Pin length works again, for BriteLite from a switch too.
+
 ## 2.1.27
 - [headline] New switches and sensors you add in Home Assistant show up in Controls again, ready to set up.
 
