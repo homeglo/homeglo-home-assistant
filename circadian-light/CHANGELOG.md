@@ -1,3 +1,6 @@
+## 2.1.27
+- [headline] New switches and sensors you add in Home Assistant show up in Controls again, ready to set up.
+
 ## 2.1.26
 - [headline] Decorations: a stronger countdown in dim homes
 - [small] Before Gather, the two blinks are quicker.
