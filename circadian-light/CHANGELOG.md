@@ -1,3 +1,10 @@
+## 2.1.29
+- [headline] BriteLite from anywhere
+- [small] Turn BriteLite on or off in the App when you're away from home.
+- [small] A Moment run right after a color or brightness change no longer says it failed.
+- [small] A switch that reaches a room with no lights in it now turns the other rooms on and off correctly.
+- [small] Undo no longer turns off a fan that was running.
+
 ## 2.1.28
 - [headline] Sensors follow the room's timer
 - [small] In a room with a room timer, a sensor uses that time or a shorter one you pick. It can no longer leave the lights on for good.
