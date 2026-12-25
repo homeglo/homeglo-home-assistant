@@ -1,3 +1,10 @@
+## 2.1.30
+- [small] A light that misses a command now reliably gets its second try, also if you save a setting at that moment.
+- [small] A light that comes back on duty while its room is slowly fading joins in smoothly. The other lights no longer jump.
+- [small] Deleting a bulb in Home Assistant no longer keeps your other rooms from switching all their lights at once.
+- [small] "Use this switch" tells you when brightness or Time Travel can't go any further.
+- [small] You can change how a plug follows its room when you're away from home.
+
 ## 2.1.29
 - [headline] BriteLite from anywhere
 - [small] Turn BriteLite on or off in the App when you're away from home.
