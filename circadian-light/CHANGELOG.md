@@ -1,3 +1,25 @@
+## 2.1.31
+- [headline] Hue dimmers can now work the way they're labeled.
+- [headline] See how bright a light is now, and why.
+- [headline] Start a new home right in the App.
+- [small] A light that comes on at 1% first no longer gets stuck there.
+- [small] Motion no longer leaves a room dark while the App shows it on.
+- [small] After Home Assistant restarts, your switches work again within seconds.
+- [small] If a light misses a scheduled On and you press Off, it stays off.
+- [small] When an Emergency ends, lights in a room that went off duty go back to how they were.
+- [small] "Also turn off" now works only on Reach 1, and not while you're changing Reaches.
+- [small] If you delete a bulb in Home Assistant, the Brain now repairs that room's Zigbee group by itself.
+- [small] If you move a light to another room in Home Assistant, Circadian now asks where it belongs.
+- [small] After a zone's Pin ends, Reset on the zone clears what's left over from it.
+- [small] New phones can join again after your home's address changes.
+- [small] With several Hue rooms, a light that misses "all on" or "all off" is put right more reliably.
+- [small] Motion or a press while the Brain is starting is no longer lost.
+- [small] A light you turn off right after a restart stays off.
+- [small] You can add a second Reach to a new switch again.
+- [small] A new Hue Smart Button turns its room on and off right away.
+- [small] Four quick presses on a Hue Smart Button no longer pin the room.
+- [small] Smart plugs with a child lock or indicator light can be set up now.
+
 ## 2.1.30
 - [small] A light that misses a command now reliably gets its second try, also if you save a setting at that moment.
 - [small] A light that comes back on duty while its room is slowly fading joins in smoothly. The other lights no longer jump.
