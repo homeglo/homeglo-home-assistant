@@ -1,3 +1,16 @@
+## 2.1.32
+- [headline] Circadian can take over your Hue switches and sensors.
+- [small] Turn off old automations right in the App.
+- [small] When a smoke or gas alarm turns your lights on, they stay on.
+- [small] You can restore your Hue switches, sensors and automations any time.
+- [small] A Moment can now put rooms off duty.
+- [small] Hue switches react faster when they have no hold set up.
+- [small] The first press on a Hue switch no longer gets lost.
+- [small] After a Moment that pins until Wake or Bed, lights ease back to normal over 30 minutes.
+- [small] A Role above 100% no longer keeps a room's lights from changing.
+- [small] A press no longer waits when you've just changed a light or room in Home Assistant.
+- [small] The Curve Designer shows the sun again.
+
 ## 2.1.31
 - [headline] Hue dimmers can now work the way they're labeled.
 - [headline] See how bright a light is now, and why.
