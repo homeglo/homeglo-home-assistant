@@ -1,3 +1,8 @@
+## 2.1.33
+- [headline] Ready for Home Assistant 2026.12.
+- [small] Hue lamps with several colors stay one lamp after the update.
+- [small] Devices that Home Assistant now splits in two stay in their room.
+
 ## 2.1.32
 - [headline] Circadian can take over your Hue switches and sensors.
 - [small] Turn off old automations right in the App.
